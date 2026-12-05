@@ -1,47 +1,48 @@
-<h1 align="center">Hi 👋, I'm Amira</h1>
-<h3 align="center">A passionate frontend developer from Egypt</h3>
+# Hello, Universe!
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=dev-amira-ezz&label=Profile%20views&color=0e75b6&style=flat" alt="dev-amira-ezz" /> </p>
+- 🧠 **What I build:** Website and web applications.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=dev-amira-ezz" alt="dev-amira-ezz" /></a> </p>
+- 🎨 **What I care about:** Accessibility, good user experience and beautiful interfaces.
 
-<p align="left"> <a href="https://twitter.com/amiraezz4007" target="blank"><img src="https://img.shields.io/twitter/follow/amiraezz4007?logo=twitter&style=for-the-badge" alt="amiraezz4007" /></a> </p>
+- 🧩 **Tech I'm using:** HTML, CSS, and JavaScript
 
-- 🔭 I’m currently working on **[Scrimba's Full-Stack Web Path](https://scrimba.com/fullstack-path-c0fullstack?via=u418292a)**
+- 🚀 **Fun fact:** I have 23 years of non-tech professional experience.
 
-- 🌱 I’m currently learning **JavaScript**
+### 🛠️ My Toolkit
 
-- 👨‍💻 All of my projects are available at [https://github.com/dev-amira-ezz](https://github.com/dev-amira-ezz)
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-- 💬 Ask me about **HTML, CSS, JavaScript**
+### Connect with me
 
-- 📫 How to reach me **aezz4007@gmail.com**
+[LinkedIn](https://linkedin.com/in/devamiraezz) • [My Scrimba Profile](https://scrimba.com/u418292a:scrims) • [My Favorite Scrimba Course](https://scrimba.com/learn-javascript-c0v?via=u418292a) • [I Built This on Scrimba](https://github.com/dev-amira-ezz/instagram-clone) • [Portfolio](https://github.com/dev-amira-ezz)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/devamiraezz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="devamiraezz" height="30" width="40" /></a>
-</p>
+[![20% Discount off Scrimba](https://i.ibb.co/HD3x73NB/scrimbassadors-cta.png)](https://scrimba.com/scrimbassadors?via=u418292a)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=dev-amira-ezz&show_icons=true&locale=en&layout=compact" alt="dev-amira-ezz" /></p>
+## 📊 GitHub Stats
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=dev-amira-ezz&show_icons=true&locale=en" alt="dev-amira-ezz" /></p>
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=dev-amira-ezz&theme=dracula)](https://git.io/streak-stats)
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=dev-amira-ezz&" alt="dev-amira-ezz" /></p>
+---
 
-<!--
-**dev-amira-ezz/dev-amira-ezz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Projects
 
-Here are some ideas to get you started:
+|                                                                                                                                                                                                                                                                                                                                                                     |                                                                                                                                                                                                                                                                                                                           |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <br>**[Instagram Clone](https://github.com/dev-amira-ezz/instagram-clone)** <img src="https://img.icons8.com/?size=120&id=4564MUHGIIbe&format=png" alt="Icon" width="18" /><br><br>It's a small project of cloning Instagram website with minimal features. It's a practice of my HTML, CSS and JavaScript skills<br><br><sub>HTML • CSS • JavaScript</sub><br><br> | <br>**[Calculator](https://github.com/dev-amira-ezz/odin-calculator)** <img src="https://img.icons8.com/?size=96&id=kI89qXDv4f5O&format=png" alt="Icon" width="18" /><br><br>It's a classical, nice-looking calculator.It's a part of my learning journey of JavaScript<br><br><sub>HTML • CSS • JavaScript</sub><br><br> |
+|                                                                                                                                                                                                                                                                                                                                                                     |                                                                                                                                                                                                                                                                                                                           |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Scrimba Courses I'm working on:
+
+[![Certificate](https://img.shields.io/badge/Fullstack%20Developer%20Path-165DFC)](https://scrimba.com?via=yourname)
+
+---
+
+### 💬 Let's Connect!
+
+Feel free to reach out if you want to collaborate on a project, talk about [your interest - e.g., web development, open source, etc.], or just chat about code!
+
+![Profile Views](https://komarev.com/ghpvc/?username=dev-amira-ezz&color=blueviolet)
