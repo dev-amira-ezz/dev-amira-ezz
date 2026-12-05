@@ -37,7 +37,7 @@
 
 ## Scrimba Courses I'm working on:
 
-[![Certificate](https://img.shields.io/badge/Fullstack%20Developer%20Path-165DFC)](https://scrimba.com?via=yourname)
+[![Certificate](https://img.shields.io/badge/Fullstack%20Developer%20Path-165DFC)](https://scrimba.com?via=u418292a)
 
 ---
 
