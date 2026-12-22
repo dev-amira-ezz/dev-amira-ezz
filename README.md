@@ -43,6 +43,6 @@
 
 ### 💬 Let's Connect!
 
-Feel free to reach out if you want to collaborate on a project, talk about [your interest - e.g., web development, open source, etc.], or just chat about code!
+Feel free to reach out if you want to collaborate on a project, talk about web development, WordPress, SEO. Here's my [email](admin@amiraezz.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=dev-amira-ezz&color=blueviolet)
